@@ -1,0 +1,24 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:form="sap.ui.layout.form">
+
+    <form:SimpleForm id="_IDGenSimpleForm1" editable="true" title="Material Master (MARA Simulation)">
+        <Label id="_IDGenLabel" text="Material Number"/>
+        <Input id="_IDGenInput" value="{material>/materialNumber}" placeholder="Enter Material Number"/>
+
+        <Label id="_IDGenLabel1" text="Material Type"/>
+        <Input id="_IDGenInput1" value="{material>/materialType}" placeholder="ROH, FERT, etc."/>
+
+        <Label id="_IDGenLabel2" text="Description"/>
+        <Input id="_IDGenInput2" value="{material>/description}" placeholder="Enter Material Description"/>
+
+        <Label id="_IDGenLabel3" text="Base Unit of Measure"/>
+        <Input id="_IDGenInput3" value="{material>/uom}" placeholder="PC, KG, etc."/>
+
+        <Label id="_IDGenLabel4" text="Plant"/>
+        <Input id="_IDGenInput4" value="{material>/plant}" placeholder="Plant (e.g. 1000)"/>
+
+        <Button id="_IDGenButton" text="Save" type="Emphasized" press=".onSaveMaterial"/>
+    </form:SimpleForm>
+
+ 
+
+</core:FragmentDefinition>

@@ -1,0 +1,29 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+  <VBox id="_IDGenVBox2">
+    <Table id="_IDGenTable" headerText="Purchase Orders" items="{poList>/pos}">
+      <columns>
+        <Column id="_IDGenColumn"><Label id="_IDGenLabel5" text="PO Number"/></Column>
+        <Column id="_IDGenColumn1"><Label id="_IDGenLabel6" text="Source PR"/></Column>
+        <Column id="_IDGenColumn2"><Label id="_IDGenLabel7" text="Plant"/></Column>
+        <Column id="_IDGenColumn3"><Label id="_IDGenLabel8" text="Date"/></Column>
+        <Column id="_IDGenColumn4"><Label id="_IDGenLabel9" text="Items"/></Column>
+        <Column id="_IDGenColumn15"><Label id="_IDGenLabel10" text="Actions"/></Column>
+      </columns>
+      <items>
+        <ColumnListItem id="_IDGenColumnListItem">
+          <cells>
+            <Text id="_IDGenText1" text="{poList>poNumber}"/>
+            <Text id="_IDGenText2" text="{poList>sourcePR}"/>
+            <Text id="_IDGenText3" text="{poList>plant}"/>
+            <Text id="_IDGenText4" text="{poList>docDate}"/>
+            <Text id="_IDGenText5" text="{poList>itemCount}"/>
+            <HBox id="_IDGenHBox2">
+              <Button id="_IDGenButton7" text="View Items" press=".onViewPOItems"/>
+              <Button id="_IDGenButton8" text="Delete" type="Reject" press=".onDeletePO"/>
+            </HBox>
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </VBox>
+</core:FragmentDefinition>

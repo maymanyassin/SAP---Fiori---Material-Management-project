@@ -1,0 +1,16 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    controllerName="mohamed.sap.com.project2.controller.View1">
+
+    <Page id="_IDGenPage1" title="MM Sandbox">
+        <IconTabBar id="mmTabs" expandable="false" select=".onTabSelect">
+            <items>
+                <IconTabFilter id="_IDGenIconTabFilter" text="Material Master" key="material" icon="sap-icon://product"/>
+                <IconTabFilter id="_IDGenIconTabFilter1" text="Purchase Requisition" key="pr" icon="sap-icon://add-document"/>
+                <IconTabFilter id="_IDGenIconTabFilter2" text="Purchase Order" key="po" icon="sap-icon://document-text"/>
+            </items>
+        </IconTabBar>
+        <VBox id="contentBox" class="sapUiSmallMargin"/>
+    </Page>
+</mvc:View>
